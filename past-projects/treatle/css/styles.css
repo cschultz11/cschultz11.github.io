@@ -1,0 +1,175 @@
+/* Set colors for background and header design */
+:root {
+  color-scheme: light;
+  --bg: #94c5e4;
+  --card: #fff;
+  --ink: #14302a;
+  --accent: #1f4d36;
+  --bad: #a12f2f;
+}
+
+/* Original layout */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  max-width: 30rem;
+  margin: auto;
+  padding: 1rem;
+  width: 100%;
+}
+
+/* Title and headers */
+header {
+  background: var(--accent);
+  color: #fff;
+  border: 4px double var(--bg);
+  border-radius: 0;
+  text-align: center;
+  padding: 1rem;
+}
+
+h1 {
+  margin: 0;
+}
+
+h2 {
+  margin: .5rem 0;
+}
+
+/* Full game screen/play message */
+#progress {
+  text-align: center;
+  margin-bottom: -.8rem;
+}
+
+#left {
+  font-weight: 700;
+  text-align: center;
+}
+
+#msg {
+  color: var(--bad);
+  min-height: 1.5em;
+  font-weight: 700;
+}
+
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: var(--card);
+  padding: .7rem 1rem;
+  margin: .5rem 0;
+  border-left: 6px solid var(--accent);
+}
+
+/* Submissions and guesses */
+form {
+  display: flex;
+  gap: .5rem;
+}
+
+input,
+button {
+  font: inherit;
+  padding: .6rem .8rem;
+  border-radius: 6px;
+  border: 2px solid var(--accent);
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  background: var(--card);
+  color: var(--ink);
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.link {
+  display: block;
+  margin: 1.5rem auto 0;
+  background: none;
+  border: 0;
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+/* Photos */
+.photo {
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-top: .6rem;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Menu and score */
+#menu,
+#end {
+  text-align: center;
+}
+
+#menu button {
+  display: block;
+  width: 100%;
+  margin: .6rem 0;
+}
+
+small {
+  display: block;
+  font-weight: 400;
+}
+
+/* Footer/Message */
+footer {
+  margin-top: auto;
+  padding: 1rem;
+  text-align: center;
+}
+
+summary {
+  cursor: pointer;
+  list-style: none;
+  font-size: 1.6rem;
+  color: var(--accent);
+  padding: .4rem;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+footer p {
+  margin: .3rem 0 0;
+}
+
+/* Util */
+[hidden] {
+  display: none!important;
+}

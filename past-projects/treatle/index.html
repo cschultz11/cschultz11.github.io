@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Treatle</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main>
+<header><h1>Treatle</h1>Name the sweet treat!</header>
+<section id="menu">
+<h2>Choose a difficulty</h2>
+<button data-level="easy">Easy<small></small></button>
+<button data-level="medium">Medium<small></small></button>
+<button data-level="hard">Hard<small></small></button>
+</section>
+<div id="game" hidden>
+<p id="progress"></p>
+<p id="left"></p>
+<ol id="hints" aria-live="polite"></ol>
+<form id="form">
+<input id="guess" aria-label="Your guess" placeholder="Your guess" autocomplete="off">
+<button>Guess</button>
+</form>
+<p id="msg" role="status"></p>
+<section id="reveal" hidden>
+<h2 id="title"></h2>
+<div class="photo" id="full"></div>
+<p id="fact"></p>
+<button id="next">Continue</button>
+</section>
+<button id="quit" class="link">Quit to menu</button>
+</div>
+<section id="end" hidden>
+<h2>Round over</h2>
+<p id="score"></p>
+<button id="again">Play again</button>
+<button id="home">Menu</button>
+</section>
+</main>
+<footer>
+<details>
+<summary>♥</summary>
+<p>For Calista, so you can beat me in this instead of Trackle</p>
+</details>
+</footer>
+<script src="js/dishes.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
